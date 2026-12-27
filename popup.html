@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Edit with VMogi</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="hdr">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="VMogi" width="24" height="24" />
+        <div>
+          <h1>VMogi</h1>
+          <p>65 AI Photo &amp; Video Effects · No Subscription</p>
+        </div>
+      </div>
+      <a class="pill" href="https://vmogi.com/showcases?utm_source=browser-extension&utm_medium=popup" target="_blank" rel="noreferrer">Showcases</a>
+    </header>
+
+    <div class="search-wrap">
+      <input id="q" type="search" placeholder="Search effects or free tools..." autocomplete="off" />
+    </div>
+
+    <nav class="tabs" role="tablist">
+      <button type="button" class="tab active" data-cat="popular">Popular</button>
+      <button type="button" class="tab" data-cat="video">Video</button>
+      <button type="button" class="tab" data-cat="pets">Pets &amp; Family</button>
+      <button type="button" class="tab" data-cat="free">Free Tools</button>
+    </nav>
+
+    <ul id="list" class="list"></ul>
+
+    <footer class="ftr">
+      <a href="https://vmogi.com/effects?utm_source=browser-extension&utm_medium=popup" target="_blank" rel="noreferrer">All 65 effects</a>
+      <span>·</span>
+      <a href="https://vmogi.com/pricing?utm_source=browser-extension&utm_medium=popup" target="_blank" rel="noreferrer">One-time packs</a>
+      <span>·</span>
+      <a href="https://vmogi.com/free-tools?utm_source=browser-extension&utm_medium=popup" target="_blank" rel="noreferrer">Free tools</a>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

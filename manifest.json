@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "VMogi: AI Photo Effects, Baby Generator & Pet Videos",
+  "short_name": "VMogi",
+  "version": "1.0.1",
+  "description": "Launch 65 AI photo & video effects — baby generator, pet dance, photo restoration, hairstyles — plus 9 free local browser tools.",
+  "homepage_url": "https://vmogi.com",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Edit with VMogi",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "permissions": ["contextMenus"],
+  "background": {
+    "service_worker": "background.js",
+    "scripts": ["background.js"]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "edit-with-vmogi@vmogi.com",
+      "strict_min_version": "121.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  }
+}
